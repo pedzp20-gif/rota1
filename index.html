@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Staff Calendar Pro</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Staff Calendar Pro</h1>
+  <div class="controls">
+    <select id="viewMode">
+      <option value="year">Year</option>
+      <option value="month">Month</option>
+      <option value="week">Week</option>
+    </select>
+    <select id="yearSelect"></select>
+    <select id="monthSelect"></select>
+    <select id="staffSelect"></select>
+    <button id="editToggle">🔐 Unlock Editing</button>
+  </div>
+</header>
+
+<section class="staff-admin">
+  <input id="newStaffName" placeholder="Add staff name">
+  <input id="newStaffColor" type="color">
+  <button onclick="addStaff()">Add Staff</button>
+</section>
+
+<div id="calendar"></div>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>

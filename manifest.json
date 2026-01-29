@@ -1,0 +1,8 @@
+{
+  "name": "Staff Calendar Pro",
+  "short_name": "Calendar Pro",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#4f46e5"
+}
